@@ -7,11 +7,11 @@ photos:
 ---
 De Philip Bloemendal Prijs voor jonge talentvolle journalistieke presentatoren, die vandaag voor de dertiende keer werd uitgereikt, is gewonnen door Syb Faes.
 
+In Beeld & Geluid ontving hij, tijdens de live-uitzending van NPO 1 Extra, gepresenteerd door Mischa Blok en verzorgd door AVROTROS, een cheque ter waarde van 3.500 euro. Dit bedrag kan hij besteden aan een opleiding om zich verder te professionaliseren in het vakgebied.
+
 <!--more-->
 
 Syb Faes is schrijver en programmamaker van Diep! met Syb, HUMAN online. In de video-essayserie [Diep!](https://www.youtube.com/watch?v=ZAA83BzxZdk) onderzoekt hij grote vragen en brengt de 22-jarige presentator filosofische ideeën tot leven met persoonlijke verhalen en absurdistische sketches.
-
-In Beeld & Geluid ontving hij, tijdens de live-uitzending van NPO 1 Extra, gepresenteerd door Mischa Blok en verzorgd door AVROTROS, een cheque ter waarde van 3.500 euro. Dit bedrag kan hij besteden aan een opleiding om zich verder te professionaliseren in het vakgebied.
 
 Uit het juryrapport: _"Syb Faes is schrijver, filosoof en presentator. Hij schuwt in zijn werk de grote levensvragen niet, en weet ze toegankelijk en helder te maken. Hij valt op door zijn onvoorwaardelijke eerlijkheid en zijn taalgebruik."_
 
