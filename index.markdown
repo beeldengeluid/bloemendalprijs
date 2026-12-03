@@ -1,8 +1,8 @@
 ---
 title: Home
 photo:
-  image: /uploads/2026-genomineerden.jpg
-  txt: Gijs Sanders
+  image: /uploads/syb_faes.jpg
+  txt: Syb Faes
 layout: home
 ---
 De Philip Bloemendal Prijs stimuleert jong journalistiek presentatietalent in de media. Genomineerden ontvangen een oorkonde en de winnaar ontvangt tevens een geldbedrag van 3500 euro, te besteden aan een studie- of opleidingsproject om zich binnen het vakgebied verder te bekwamen.
