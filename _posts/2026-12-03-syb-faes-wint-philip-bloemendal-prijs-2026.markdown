@@ -5,9 +5,7 @@ photos:
   - image: /uploads/syb_faes.jpg
     txt: "Syb Faes"
 ---
-De Philip Bloemendal Prijs voor jonge talentvolle journalistieke presentatoren, die vandaag voor de dertiende keer werd uitgereikt, is gewonnen door Syb Faes.
-
-In Beeld & Geluid ontving hij, tijdens de live-uitzending van NPO 1 Extra, gepresenteerd door Mischa Blok en verzorgd door AVROTROS, een cheque ter waarde van 3.500 euro. Dit bedrag kan hij besteden aan een opleiding om zich verder te professionaliseren in het vakgebied.
+De Philip Bloemendal Prijs voor jonge talentvolle journalistieke presentatoren, die voor de dertiende keer werd uitgereikt, is gewonnen door Syb Faes. In Beeld & Geluid ontving hij, tijdens de live-uitzending van NPO 1 Extra, gepresenteerd door Mischa Blok en verzorgd door AVROTROS, een cheque ter waarde van 3.500 euro. Dit bedrag kan hij besteden aan een opleiding om zich verder te professionaliseren in het vakgebied.
 
 <!--more-->
 
